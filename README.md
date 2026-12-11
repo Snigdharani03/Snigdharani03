@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Snigdharani 👋
 
-<!--
-**Snigdharani03/Snigdharani03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Scientist with 4+ years in Data & AI, building **agentic AI systems** and LLM pipelines.
+PhD scholar in Data Science & AI at IIT Roorkee · Based in New Delhi, India.
 
-Here are some ideas to get you started:
+## What I build
+- Multi-agent systems with LangGraph: supervisor, tool-using and human-in-the-loop agents
+- Retrieval-augmented generation (RAG) and agentic RAG over documents and databases
+- Evaluation and observability for LLM applications
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+🚧 Currently building three agentic AI projects. Links coming soon.
+
+## Tech stack
+Python · LangGraph · LangChain · MCP · FastAPI · Streamlit · PostgreSQL · Docker · scikit-learn
+
+## Connect
+[LinkedIn](www.linkedin.com/in/snigdhraniswain) · [Email](mailto:singdhars@gmail.com)
